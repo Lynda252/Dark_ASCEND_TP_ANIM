@@ -1,0 +1,65 @@
+/* Réinitialisation globale */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Centrage du jeu */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100vw;
+  min-height: 100vh;
+  background-color: #171522;
+}
+
+/* Conteneur principal */
+#conteneurJeu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Zone du canvas principal */
+#zonePrincipale {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Inventaire */
+#canvasInventaire {
+  display: none;
+  width: 260px;
+  height: 600px;
+}
+
+/* Touches */
+#aideTouches {
+  width: 150px;
+  padding: 15px;
+  color: #fff0d0;
+  background-color: #302044;
+  border: 3px solid #75528b;
+  text-align: center;
+  font-family: "Redaction 50";
+}
+
+#aideTouches h2 {
+  margin-bottom: 25px;
+  color: #e9c77b;
+}
+
+#aideTouches p {
+  margin-bottom: 10px;
+}
+
+/* Canvas principal */
+#monCanvas {
+  display: block;
+  width: 900px;
+  max-width: 100%;
+  height: auto;
+}

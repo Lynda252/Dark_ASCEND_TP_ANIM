@@ -1,0 +1,25 @@
+Resources utilisées pour le jeu :
+
+- Sprites et visuels :
+https://toffeecraft.itch.io/fantasy-ui-user-interaface 
+https://pixel-1992.itch.io/free-pixel-art-background-dark-gothic-caslte-and-entrance-sprite
+https://urais.itch.io/animatedtorches
+https://clockworkraven.itch.io/raven-fantasy-icons
+https://pixel-poem.itch.io/dungeon-assetpuck 
+https://quintino-pixels.itch.io/free-pixel-art-skill-icons-pack
+https://axiale.itch.io/2d-heart-assets
+https://merchant-shade.itch.io/16x16-mixed-rpg-icons
+https://michael-jay-rov.itch.io/pixel-dragons
+https://elie-automata.itch.io/dragonplate-knight-animated-dark-fantasy-monster
+
+
+- Fonts:
+https://fonts.google.com/specimen/Redaction+50?preview.script=Latn
+
+
+- musiques :
+https://opengameart.org/content/8bit-action-soundtrack
+https://opengameart.org/content/jrpg-keys
+https://opengameart.org/content/8-bit-haunted-house-theme
+https://opengameart.org/content/boss-battle-2-8-bit
+https://opengameart.org/content/spooky-dungeon
